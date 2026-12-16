@@ -12,7 +12,9 @@
     <script>
         window.location.replace('https://williwolff.com' + window.location.pathname + window.location.search + window.location.hash);
     </script>
-    <meta http-equiv="refresh" content="0; url=https://williwolff.com/">
+    <!-- Fallback only without JavaScript: a 0s refresh next to the script can
+         fire first and replace the same-path navigation with the home page. -->
+    <noscript><meta http-equiv="refresh" content="0; url=https://williwolff.com/"></noscript>
     <style>
         body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
                background: #09090b; color: #e4e4e7; text-align: center; padding: 1.5rem;
